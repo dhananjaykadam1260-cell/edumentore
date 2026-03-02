@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edumentore — Learn Differently</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">E</span>
+        <span class="logo-text">dumentore</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#mentors">Mentors</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#" class="btn-ghost">Sign in</a>
+        <a href="#" class="btn-primary">Get started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#mentors">Mentors</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#">Sign in</a></li>
+        <li><a href="#" class="btn-primary">Get started</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-badge reveal">
+        <span class="dot"></span> Over 50,000 students mentored worldwide
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="line">Learn with</span>
+        <span class="line italic">real mentors,</span>
+        <span class="line">real outcomes.</span>
+      </h1>
+      <p class="hero-subtitle reveal">
+        Edumentore connects ambitious learners with expert mentors across design, tech, business, and more — live sessions, curated paths, lasting results.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#courses" class="btn-primary large">Explore courses</a>
+        <a href="#how" class="btn-outline large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><polygon points="10,8 16,12 10,16" fill="currentColor"/></svg>
+          Watch how it works
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat">
+          <span class="stat-num" data-target="50">0</span><span>K+</span>
+          <span class="stat-label">Students</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="1200">0</span><span>+</span>
+          <span class="stat-label">Mentors</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span>%</span>
+          <span class="stat-label">Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="card-float card-f1">
+        <img src="https://i.pravatar.cc/48?img=5" alt="mentor" />
+        <div>
+          <div class="cf-name">Sarah K.</div>
+          <div class="cf-role">UX Design Mentor</div>
+        </div>
+        <div class="cf-stars">★★★★★</div>
+      </div>
+      <div class="card-float card-f2">
+        <div class="cf-icon">🎯</div>
+        <div>
+          <div class="cf-name">Goal achieved!</div>
+          <div class="cf-role">Frontend Dev path complete</div>
+        </div>
+      </div>
+      <div class="card-float card-f3">
+        <div class="cf-icon">📈</div>
+        <div>
+          <div class="cf-name">+240% skill growth</div>
+          <div class="cf-role">avg after 3 months</div>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <div class="hero-img-inner">
+          <div class="live-badge">🔴 LIVE SESSION</div>
+          <div class="session-card">
+            <div class="session-header">
+              <img src="https://i.pravatar.cc/56?img=12" alt="mentor" class="session-avatar" />
+              <div>
+                <div class="session-name">Dr. Marcus Wei</div>
+                <div class="session-topic">Advanced React Patterns</div>
+              </div>
+            </div>
+            <div class="session-bar">
+              <div class="session-progress"></div>
+            </div>
+            <div class="session-meta">
+              <span>32 attending</span>
+              <span>48 min left</span>
+            </div>
+            <div class="session-attendees">
+              <img src="https://i.pravatar.cc/28?img=3" alt="" />
+              <img src="https://i.pravatar.cc/28?img=7" alt="" />
+              <img src="https://i.pravatar.cc/28?img=15" alt="" />
+              <img src="https://i.pravatar.cc/28?img=22" alt="" />
+              <span>+28 more</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUSTED BY -->
+  <section class="trusted">
+    <p class="trusted-label">Trusted by learners at</p>
+    <div class="logo-scroll">
+      <div class="logo-track">
+        <span>Google</span><span>Spotify</span><span>Airbnb</span><span>Stripe</span><span>Figma</span><span>Notion</span><span>Vercel</span><span>Linear</span>
+        <span>Google</span><span>Spotify</span><span>Airbnb</span><span>Stripe</span><span>Figma</span><span>Notion</span><span>Vercel</span><span>Linear</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses section" id="courses">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Explore</span>
+        <h2>Find your <em>perfect</em> learning path</h2>
+        <p>From beginner to expert — every course is paired with a live mentor.</p>
+      </div>
+      <div class="filter-bar reveal">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="design">Design</button>
+        <button class="filter" data-filter="dev">Development</button>
+        <button class="filter" data-filter="business">Business</button>
+        <button class="filter" data-filter="data">Data & AI</button>
+      </div>
+      <div class="course-grid" id="course-grid">
+        <!-- JS populated -->
+      </div>
+      <div class="courses-cta reveal">
+        <a href="#" class="btn-outline">View all 300+ courses</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how section" id="how">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Process</span>
+        <h2>How <em>Edumentore</em> works</h2>
+        <p>Three simple steps to transform your skills.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-icon">🔍</div>
+          <h3>Find your path</h3>
+          <p>Browse curated learning paths or take our 2-minute skill assessment to get matched with the perfect course.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <div class="step-icon">🤝</div>
+          <h3>Meet your mentor</h3>
+          <p>Get paired with a vetted industry expert who guides you through live sessions, feedback, and real-world projects.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <div class="step-icon">🚀</div>
+          <h3>Launch your future</h3>
+          <p>Build a portfolio, earn a certificate, and join a network of 50K+ alumni opening doors to new opportunities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENTORS -->
+  <section class="mentors section" id="mentors">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Mentors</span>
+        <h2>Learn from the <em>best</em> in the field</h2>
+        <p>Every mentor is vetted, experienced, and passionate about teaching.</p>
+      </div>
+      <div class="mentor-grid" id="mentor-grid">
+        <!-- JS populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Stories</span>
+        <h2>Real learners, <em>real results</em></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"Edumentore completely changed my career. Within 6 months of mentored learning, I landed a senior design role at a tech startup. The live sessions were invaluable."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/40?img=32" alt="" />
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Product Designer @ Intercom</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi reveal large-testi">
+          <div class="testi-stars">★★★★★</div>
+          <p>"I tried three other platforms before Edumentore. None of them had the human connection that makes the difference between watching videos and actually <em>becoming</em> a developer."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/40?img=61" alt="" />
+            <div>
+              <strong>James Okonkwo</strong>
+              <span>Full-Stack Engineer @ Stripe</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi reveal">
+          <div class="testi-stars">★★★★★</div>
+          <p>"My mentor reviewed every project personally. That feedback loop accelerated my growth more than years of self-study."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/40?img=47" alt="" />
+            <div>
+              <strong>Anya Volkov</strong>
+              <span>Data Scientist @ Spotify</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Pricing</span>
+        <h2>Simple, <em>transparent</em> pricing</h2>
+        <p>No hidden fees. Cancel anytime.</p>
+      </div>
+      <div class="price-toggle reveal">
+        <span class="toggle-label">Monthly</span>
+        <button class="toggle-btn" id="price-toggle">
+          <span class="toggle-thumb"></span>
+        </button>
+        <span class="toggle-label">Annual <span class="save-badge">Save 30%</span></span>
+      </div>
+      <div class="price-grid reveal">
+        <div class="price-card">
+          <div class="price-tier">Starter</div>
+          <div class="price-amount"><span class="currency">$</span><span class="price-num" data-monthly="19" data-annual="13">19</span><span class="price-period">/mo</span></div>
+          <p class="price-desc">Perfect for curious learners exploring new skills.</p>
+          <ul class="price-features">
+            <li>✓ 5 courses access</li>
+            <li>✓ 2 live mentor sessions/mo</li>
+            <li>✓ Community access</li>
+            <li>✗ Certificates</li>
+            <li>✗ 1-on-1 mentoring</li>
+          </ul>
+          <a href="#" class="btn-outline full">Start free trial</a>
+        </div>
+        <div class="price-card featured">
+          <div class="price-badge">Most popular</div>
+          <div class="price-tier">Pro</div>
+          <div class="price-amount"><span class="currency">$</span><span class="price-num" data-monthly="49" data-annual="34">49</span><span class="price-period">/mo</span></div>
+          <p class="price-desc">For serious learners committed to career transformation.</p>
+          <ul class="price-features">
+            <li>✓ Unlimited courses</li>
+            <li>✓ 8 live sessions/mo</li>
+            <li>✓ 1-on-1 mentoring</li>
+            <li>✓ Certificates</li>
+            <li>✓ Career support</li>
+          </ul>
+          <a href="#" class="btn-primary full">Start free trial</a>
+        </div>
+        <div class="price-card">
+          <div class="price-tier">Teams</div>
+          <div class="price-amount"><span class="currency">$</span><span class="price-num" data-monthly="99" data-annual="69">99</span><span class="price-period">/mo</span></div>
+          <p class="price-desc">For companies upskilling entire teams.</p>
+          <ul class="price-features">
+            <li>✓ Everything in Pro</li>
+            <li>✓ Up to 25 seats</li>
+            <li>✓ Admin dashboard</li>
+            <li>✓ Custom learning paths</li>
+            <li>✓ Dedicated success manager</li>
+          </ul>
+          <a href="#" class="btn-outline full">Contact sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <div class="cta-blobs">
+        <div class="cta-blob b1"></div>
+        <div class="cta-blob b2"></div>
+      </div>
+      <h2 class="reveal">Your best learning<br><em>starts today.</em></h2>
+      <p class="reveal">Join 50,000+ learners who changed their careers with Edumentore.</p>
+      <div class="cta-actions reveal">
+        <a href="#" class="btn-white large">Start for free</a>
+        <a href="#" class="btn-ghost-white large">Talk to an advisor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-mark">E</span>
+            <span class="logo-text">dumentore</span>
+          </a>
+          <p>Empowering learners through expert mentorship since 2020.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Platform</h4>
+            <ul>
+              <li><a href="#">Browse courses</a></li>
+              <li><a href="#">Find a mentor</a></li>
+              <li><a href="#">Live sessions</a></li>
+              <li><a href="#">Certificates</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Press</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">Help center</a></li>
+              <li><a href="#">Community</a></li>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">Become a mentor</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Edumentore. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
